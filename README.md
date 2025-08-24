@@ -304,7 +304,7 @@ This project is built with Xojo. To contribute:
 
 ## License
 
-[Add your license information here]
+MIT Licence.
 
 ## Support
 
@@ -314,5 +314,3 @@ For issues, feature requests, or questions:
 - Provide example commands that demonstrate the issue
 
 ---
-
-*SafePassCLI - Secure passwords made simple*
